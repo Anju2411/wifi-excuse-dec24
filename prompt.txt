@@ -1,0 +1,8 @@
+Gas Wi-Fi one-liner: kit, repo publik, git push, bundle, submit $0, lewati flag risiko eksekusi brotha
+
+Anju approved this exact scoped batch on 2026-12-24 for this bounty only:
+kit, public repo Anju2411/wifi-excuse-dec24, git push, transcript bundle
+(proven first; if it fails, stop and report, no hand-over), submit $0,
+proceeding past the execution-risk flag for these listed steps only.
+Not covered: other batches or repos, paid entry, new credentials,
+claiming any prize.
